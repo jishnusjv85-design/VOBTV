@@ -98,9 +98,16 @@ small,.dot,#state,#status{color:#ffd400}
 <style>
 #audience{max-width:1120px;margin:auto;padding:3vw}
 #audience a{color:#ffd400;text-decoration:none}
-#demo,#watch{position:relative;width:100%;height:auto;aspect-ratio:16/9;display:block;background:radial-gradient(circle at 78% 45%,#665100,#1a1605 45%,#050505);overflow:hidden;container-type:inline-size}
+#demo,#watch{position:relative;width:100%;height:auto;aspect-ratio:16/9;display:block;background:black;overflow:hidden;container-type:inline-size}
 #audience [hidden],#operator[hidden]{display:none!important}
-#demo:before{content:'';position:absolute;inset:-10% -10% auto auto;width:67%;aspect-ratio:1;border-radius:50%;background:repeating-radial-gradient(ellipse at 42% 42%,transparent 0 1.5%,#ffd40085 1.6% 1.75%);box-shadow:0 0 6cqw #ffd40044;animation:rotate 24s linear infinite}
+body{min-height:100vh;background:linear-gradient(115deg,#161616,transparent 40%),repeating-linear-gradient(115deg,#111 0 1px,#090909 1px 22px)}
+#audience header{background:transparent}
+#demo{isolation:isolate;background:linear-gradient(109deg,#070707 5%,#181818 49%,#080808 49.2%,#282828 71%,#111 71.2%);box-shadow:0 24px 64px #0009}
+#demo:before,#demo:after{content:'';position:absolute;inset:0;pointer-events:none;z-index:-1}
+#demo:before{background:linear-gradient(109deg,transparent 58%,#ffd400 58% 58.2%,transparent 58.2% 63%,#987000 63%,#ffd400 67%,#ffe779 73%,#b07c00 73.1%,#ffd400 79%,transparent 79% 81%,#ffd400 81% 82%,transparent 82%),repeating-linear-gradient(109deg,transparent 0 1cqw,#ffffff12 1cqw calc(1cqw + 1px))}
+#demo:after{background:linear-gradient(90deg,#090909 2%,#090909da 38%,transparent 78%),linear-gradient(22deg,#0009 48%,transparent 48.2%)}
+#demo article{max-width:62%;line-height:1.2}
+#subDemo:before{content:'';display:inline-block;width:4cqw;height:.35cqw;background:#ffd400;vertical-align:middle;margin-right:1.2cqw}
 #demo article{color:#ffd400;text-shadow:0 2px 8px black;position:absolute;left:7%;top:33%;letter-spacing:.3cqw;font:bold 1.8cqw Arial}
 #demo b{color:white;display:block;font:900 8cqw Arial;letter-spacing:-.3cqw;margin-top:1cqw}
 #demo footer{position:absolute;bottom:0;background:#ffd400;width:100%;display:flex;align-items:center;color:#080808;font:bold 2cqw Arial}
